@@ -1,5 +1,9 @@
 # Public release notes
 
+## 2026-11-30 — Club credit on staff order receipts
+
+Prepared a receipt update that labels club credit separately from coupons and other payments so staff can reconcile the final amount. The receipt check used synthetic orders and produced no real messages. Deployment is pending coordinated invoice-print verification.
+
 ## Prepared source observations and recovery · November 25, 2026
 
 The existing supplier worker can observe a trusted source amount before financial
