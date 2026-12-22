@@ -1,5 +1,9 @@
 # Public release notes
 
+## 2026-12-22 — Brand worksheets for Digikala exports · 2026.12.22.1
+
+The prepared update checks each brand worksheet against the optional summary and flags conflicting prices before generating a file. Staff can review duplicate variants and unusually large price changes by row number. Separate prompts explain which seller template to use for stock and selling prices, and which to use for requested reference prices. Validation covered both flows with a simulated messaging transport. No marketplace upload was performed.
+
 ## 2026-11-30 — Club credit on staff order receipts
 
 Prepared a receipt update that labels club credit separately from coupons and other payments so staff can reconcile the final amount. The receipt check used synthetic orders and produced no real messages. Deployment is pending coordinated invoice-print verification.
