@@ -1,5 +1,9 @@
 # Public release notes
 
+## 2026-12-23 — Full and partial stock lists · 2026.12.23.1
+
+The Digikala workbook tool separates complete stock lists from partial updates. For a complete list, a missing eligible model now gets zero seller stock while its price and active flag stay unchanged. Partial updates preserve items outside the file. The export summary identifies the rows that changed so staff can review them before upload.
+
 ## 2026-12-22 — Brand worksheets for Digikala exports · 2026.12.22.1
 
 The prepared update checks each brand worksheet against the optional summary and flags conflicting prices before generating a file. Staff can review duplicate variants and unusually large price changes by row number. Separate prompts explain which seller template to use for stock and selling prices, and which to use for requested reference prices. Validation covered both flows with a simulated messaging transport. No marketplace upload was performed.
