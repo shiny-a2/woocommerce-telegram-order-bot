@@ -1,5 +1,9 @@
 # Public release notes
 
+## 2026-12-26 — Four-column brand worksheets · 2026.12.26.1
+
+Staff can use brand worksheets without a combined tab for both selling-price and stock exports and requested reference prices. The tool reads the price from column D in the new layout or E in the existing five-column layout. It checks a summary tab when present and ignores blank rows with a leftover unit. The prompts identify the detected price column and warn staff to use partial updates for incomplete lists. Both exports remain local files for review before upload.
+
 ## 2026-12-23 — Full and partial stock lists · 2026.12.23.1
 
 The Digikala workbook tool separates complete stock lists from partial updates. For a complete list, a missing eligible model now gets zero seller stock while its price and active flag stay unchanged. Partial updates preserve items outside the file. The export summary identifies the rows that changed so staff can review them before upload.
